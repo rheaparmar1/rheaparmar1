@@ -17,7 +17,7 @@ I'm a third-year Data Science student at the **University of Waterloo**, and I'm
 - 🧪 **MIU Bench**: an LLM agent benchmark for real insurance workflows at Manulife, planned for external release
 - 📅 **[QuestSync](https://quest-sync.com)**: turns course outlines and schedule screenshots into calendar files
 - 🌐 **[My portfolio site](https://rheaparmar.com)**: a boarding pass on a world map of where I've worked and traveled
-- 🤝 **Gursikh Sabha Canada**: volunteering as a software engineer
+
 
 ---
 
@@ -28,6 +28,8 @@ I'm a third-year Data Science student at the **University of Waterloo**, and I'm
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
+![Java](https://img.shields.io/badge/-Java-007396?logo=openjdk&logoColor=white&style=for-the-badge)
+![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white&style=for-the-badge)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white&style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge)
