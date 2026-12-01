@@ -55,13 +55,6 @@ I'm a third-year Data Science student at the **University of Waterloo**, and I'm
 
 ---
 
-## 📊 GitHub Stats
-
-![Rhea's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rheaparmar1&show_icons=true&theme=vue)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rheaparmar1&layout=compact&theme=vue)
-
----
-
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
